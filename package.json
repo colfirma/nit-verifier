@@ -1,6 +1,6 @@
 {
   "name": "nit-verifier",
-  "version": "1.0.8",
+  "version": "1.0.10",
   "description": "",
   "main": "index.js",
   "types": "index.d.ts",
@@ -24,5 +24,6 @@
   "repository": {
     "type": "git",
     "url": "git+https://github.com/mauriciorobayo/nit-verifier.git"
-  }
+  },
+  "homepage": "https://colfirma.com"
 }
